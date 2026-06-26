@@ -1,0 +1,6 @@
+{
+  "name": "Fisioterapia Aquática - Casos Clínicos",
+  "description": "Apresentação interativa de slides de casos clínicos de Fisioterapia Aquática dos pacientes Maria Genoveva e Olsemar Araújo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
